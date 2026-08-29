@@ -1,0 +1,39 @@
+Sheew Public License (SPL) Version 1.0
+
+Copyright (c) 2026 MildGalaxy2259
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Project"), to deal
+in the Project without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Project, subject to the following conditions:
+
+1. Free Inclusion in Modpacks
+   The Project may be included in any Minecraft modpack (free or commercial)
+   without explicit permission.
+
+2. No Commercial Core
+   You may NOT use the Project's source code or its derivative works as a
+   foundation for writing proprietary paid code. Using the Project as a
+   library/dependency in a paid mod is allowed, provided that only your
+   additional content is paid, and the core mechanisms from the Project
+   remain freely available under this license.
+
+3. License Relicensing Option
+   The original author (copyright holder) may relicense the Project at any
+   time to any version of the following licenses:
+   - Apache License 2.0
+   - GNU General Public License (GPL) — any version
+   - Mozilla Public License (MPL) — any version
+   
+   Upon relicensing, the new license applies to all future versions.
+   Previous versions remain under SPL unless explicitly stated otherwise.
+
+4. Retention of Notices
+   All copies of the Project, whether in source or binary form, must retain
+   this license notice and the above copyright notice.
+
+5. Disclaimer of Warranty
+   THE PROJECT IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT.
